@@ -107,6 +107,8 @@
 
 ## Related projects
 
+- [ToolPipe](https://toolpipe.dev) - Free developer utility API with 70+ endpoints (JSON formatting, Base64, hashing, DNS lookup, SSL checking, QR codes, and more). Also available as an MCP server for AI agents.
+
 - [FaaS boilerplates](https://github.com/hasura/cloud-functions-boilerplates) - Boilerplates for FaaS offerings that work in conjunction with Hasura GraphQL Engine's event triggers.
 - [CloudCompose](https://cloudcompose.io) - An open community marketplace for serverless functions and workflows.
 - [Mutton](https://github.com/hmngwy/mutton) - A Python shim library for better AWS Lambda handlers.
