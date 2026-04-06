@@ -6,6 +6,7 @@
 
 **Say *hello* on [Twitter](https://twitter.com/pmmuens).**
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for serverless multi-agent orchestration, event-driven task delegation, and automated workflow coordination. MIT licensed.
 ## Table of contents
 
 - [General](#general)
