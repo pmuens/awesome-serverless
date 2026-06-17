@@ -95,6 +95,7 @@
 - [Event Gateway Getting Started](https://github.com/serverless/event-gateway-getting-started) - Walkthrough application for using the Event Gateway.
 - [Utils](https://github.com/serverless/utils) - General Serverless utilities.
 - [CloudWatch public metrics](https://github.com/RafalWilinski/cloudwatch-public-metrics) - Expose AWS CloudWatch metrics as a public HTML page.
+- [GCF-bridge](https://github.com/shijiuzhang/GCF-bridge) - A lightweight, efficient bridge tool designed for the Cloudflare ecosystem.
 - [Invoicely](https://github.com/EwanValentine/invoicely) - Invoice automation tool.
 - [World Cup Slackbot](https://github.com/phstc/serverless-world-cup-slack-bot) - Post 2018 FIFA World Cup Russia™ matches events to Slack.
 - [Serverless Express](https://github.com/mikestaub/serverless-express) - Run your unmodified express app on AWS Lambda via the Serverless Framework.
